@@ -37,7 +37,6 @@ Principal público, SHA8 `0692f705`; chaves `principal_proprio_*` e `comparacao_
 
 ## Demonstração
 
-- [Guia para executar a demonstração](docs/DEMONSTRACAO.md).
 - [PREENCHER: link do bot ou da demo].
 - [PREENCHER: link do vídeo].
 
@@ -51,7 +50,7 @@ Principal público, SHA8 `0692f705`; chaves `principal_proprio_*` e `comparacao_
 ├── src/                     # preparo, treino, avaliação, inferência e bot
 ├── tests/                   # unittest com imagens sintéticas e stubs
 ├── models/MODELO.md         # identificação do P3; pesos fora do Git
-├── docs/                    # fluxo, ambiente, créditos e diagnósticos históricos
+├── docs/                    # fluxo, ambiente, créditos e resultados finais
 │   ├── resultados/          # fonte numérica e tabelas
 │   └── figuras/             # gráficos sem fotos
 ├── scripts/                 # roteiros históricos, identificadores anonimizados
@@ -122,7 +121,7 @@ python -m src.bot
 
 Consulte [models/MODELO.md](models/MODELO.md) para SHA-256, métricas, limitações e substituição. **Pesos não estão no Git.**
 
-[PREENCHER: link dos pesos]. A publicação depende da decisão do responsável sobre licenças e condições de uso.
+https://drive.google.com/file/d/1iLzxAFu_1is7R7UPys2QFX7HHviShsUp/view?usp=sharing. A publicação depende da decisão do responsável sobre licenças e condições de uso.
 
 ## Dados
 

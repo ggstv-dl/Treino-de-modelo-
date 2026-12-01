@@ -33,7 +33,7 @@ def main():
     if args.passes < 1:
         parser.error("--passes deve ser positivo")
     if not (RUNTIME / "onnxruntime").is_dir():
-        parser.error("Instale o runtime isolado conforme docs/teste_sam2_5imagens.md")
+        parser.error("Runtime ONNX ausente em runs/runtime_sam2_cuda13/onnxruntime")
     sys.path.insert(0, str(RUNTIME))
 
     import cv2

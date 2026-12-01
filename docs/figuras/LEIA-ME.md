@@ -11,4 +11,4 @@ As imagens abaixo foram copiadas de gráficos inspecionados dos resultados locai
 - [comparacao_mesmo_conjunto.png](comparacao_mesmo_conjunto.png): gráfico sem foto.
 - [miou_por_local_test.png](miou_por_local_test.png): gráfico sem foto.
 
-Antes de publicar, o responsável deve conferir visualmente os títulos, legendas e identificação dos modelos. As figuras históricas na raiz de docs/ são diagnósticos separados e não foram usadas para escolher o P3.
+As figuras apresentam os resultados finais registrados do P3 e do baseline principal público, com a identificação de cada modelo nos títulos e legendas.

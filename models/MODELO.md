@@ -36,4 +36,4 @@ Rótulos pré-anotados por SAM e corrigidos no CVAT; 1768 avisos geométricos em
 3. Atualizar esta ficha e reiniciar o bot; o modelo fica em cache no processo.
 4. Para outro caminho, definir `MODEL_WEIGHTS` no `.env` local. Caminhos relativos partem da raiz; vazio usa o padrão.
 
-[PREENCHER: link dos pesos]. Condições de publicação e licenças precisam de confirmação pelo responsável.
+https://drive.google.com/file/d/1iLzxAFu_1is7R7UPys2QFX7HHviShsUp/view?usp=sharing. Condições de publicação e licenças precisam de confirmação pelo responsável.

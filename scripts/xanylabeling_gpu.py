@@ -6,7 +6,7 @@ import sys
 root = Path(__file__).resolve().parents[1]
 runtime = root / "runs/runtime_sam2_cuda13"
 if not (runtime / "onnxruntime").is_dir():
-    raise SystemExit("Runtime ausente. Consulte docs/teste_sam2_5imagens.md")
+    raise SystemExit("Runtime ONNX ausente em runs/runtime_sam2_cuda13/onnxruntime")
 sys.path.insert(0, str(runtime))
 os.environ["X_ANYLABELING_DEVICE"] = "GPU"
 
