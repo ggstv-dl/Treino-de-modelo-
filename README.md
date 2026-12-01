@@ -35,10 +35,13 @@ Principal público, SHA8 `0692f705`; chaves `principal_proprio_*` e `comparacao_
 
 **Comparações só valem dentro do mesmo conjunto.** IoU/Dice medem concordância com os rótulos disponíveis, pré-anotados por SAM e corrigidos no CVAT, não verdade de campo validada por especialista. O test é separado por local/sessão, mas não é um voo independente. Não foi escolhido limiar, checkpoint ou configuração pelo test. Consulte [tabelas, fontes e limitações](docs/resultados/).
 
-## Demonstração
+## Demonstração e apresentação
 
-- [PREENCHER: link do bot ou da demo].
-- [PREENCHER: link do vídeo].
+- [Bot no Telegram](https://t.me/analise_drone_bot).
+- [Vídeo de demonstração](https://youtu.be/YvdPwQjRQ1M).
+- [Apresentação do pitch](https://docs.google.com/presentation/d/1kOFDkjA_Vb2l-MOhLoA4KVICFKWusSstmizSK8rTWlA/edit?usp=sharing).
+
+O bot responde enquanto `python -m src.bot` estiver rodando no computador conectado à internet.
 
 ## Estrutura do repositório
 
@@ -170,6 +173,4 @@ Consulte [LICENCAS_E_CREDITOS.md](docs/LICENCAS_E_CREDITOS.md). Licenças de dep
 - Jeferson Machado dos Santos.
 - Maicon de Sousa Pontes.
 
-[PREENCHER: divisão de tarefas confirmada].
-
-Papel do repositório Geo_Map: [PREENCHER: confirmar relação com este projeto].
+O [Geo_Map](https://github.com/HugoAlexandreCarvalho/Geo_Map) é o repositório que versiona o processamento e a limpeza dos dados utilizados no treinamento do modelo. Ele complementa este repositório ao registrar essas etapas de preparação dos dados.
